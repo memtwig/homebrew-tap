@@ -1,28 +1,28 @@
 class Memtwig < Formula
   desc "Git-native Markdown memory layer and MCP server for AI coding agents"
   homepage "https://memtwig.com"
-  version "1.6.0"
+  version "1.7.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/memtwig/memtwig/releases/download/v1.6.0/memtwig_1.6.0_darwin_arm64.tar.gz"
-      sha256 "d493a6a5aab97efedb050e9e38aa24052c43a4c147f3d873966104afa9180c10"
+      url "https://github.com/memtwig/memtwig/releases/download/v1.7.0/memtwig_1.7.0_darwin_arm64.tar.gz"
+      sha256 "a38c11eacc7f259e916a9a15230082cfc636d511fcf4906b6458ac7d565ca3d7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/memtwig/memtwig/releases/download/v1.6.0/memtwig_1.6.0_darwin_amd64.tar.gz"
-      sha256 "1745523b07c3e53dddc3e802b9bb4328c22c2817bea1d76d0406707458761995"
+      url "https://github.com/memtwig/memtwig/releases/download/v1.7.0/memtwig_1.7.0_darwin_amd64.tar.gz"
+      sha256 "8866b7058b15b168d8915d50610d11a2662d5cd84644ae3c1366edc2bd316ed7"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/memtwig/memtwig/releases/download/v1.6.0/memtwig_1.6.0_linux_arm64.tar.gz"
-      sha256 "ad74ff6c61722095f50a81a18bba8400ab2abcff9be5c062c40d27899cdedea4"
+      url "https://github.com/memtwig/memtwig/releases/download/v1.7.0/memtwig_1.7.0_linux_arm64.tar.gz"
+      sha256 "6db78230f158cab664049e209b4238c100ce3d83abdc28104bd8452f4e54fcb7"
     end
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/memtwig/memtwig/releases/download/v1.6.0/memtwig_1.6.0_linux_amd64.tar.gz"
-      sha256 "d771eba1d75d13437f06550ee78122a0406edbffd626a24bd2b448add18c9037"
+      url "https://github.com/memtwig/memtwig/releases/download/v1.7.0/memtwig_1.7.0_linux_amd64.tar.gz"
+      sha256 "f9a2d6eabab39a20fdfae7e1ee9312ec3d0631841fbb311414667a43a3f47877"
     end
   end
 
